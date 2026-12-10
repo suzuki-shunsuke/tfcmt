@@ -15,13 +15,13 @@ workflows:
     '.github/workflows/test-main.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'aquaproj/aqua-installer@v4.2.0'
+        - 'aquaproj/aqua-installer@v4.2.1'
     '.github/workflows/test.yaml': []
     '.github/workflows/watch-star.yaml':
         - 'suzuki-shunsuke/watch-star-action@v0.1.1'
     '.github/workflows/wc_autofix.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'aquaproj/aqua-installer@v4.2.0'
+        - 'aquaproj/aqua-installer@v4.2.1'
         - 'autofix-ci/action@v1.3.4'
     '.github/workflows/workflow_call_test.yaml': []
 dependencies:
@@ -35,9 +35,9 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'aquaproj/aqua-installer@v4.2.0':
-        ref: 'v4.2.0'
-        commit: 'sha1-c4b4103e24fc1a5271e45efb5e80190c7871362a'
+    'aquaproj/aqua-installer@v4.2.1':
+        ref: 'v4.2.1'
+        commit: 'sha1-966f80266c2191b1b85ff936343ebb7b6d5b9ac1'
         owner_id: 95116411
         repo_id: 400140776
     'autofix-ci/action@v1.3.4':
